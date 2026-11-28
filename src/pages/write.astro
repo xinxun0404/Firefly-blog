@@ -1,0 +1,21 @@
+---
+import WriteEditor from "@components/write/WriteEditor.svelte";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { INDENT_GUIDES_CSS } from "@/utils/write/indent-guides";
+import "@/styles/markdown.css";
+import "@/styles/markdown-extend.styl";
+
+const title = "写作";
+const description = "在博客里直接书写与发布文章";
+---
+
+<style is:global set:html={INDENT_GUIDES_CSS} />
+
+<MainGridLayout title={title} description={description}>
+  <meta slot="head" name="robots" content="noindex" />
+  <div class="flex w-full rounded-(--radius-large) overflow-hidden relative">
+    <div class="card-base z-10 px-4 md:px-6 py-4 md:py-6 relative w-full">
+      <WriteEditor client:load />
+    </div>
+  </div>
+</MainGridLayout>

@@ -1,0 +1,98 @@
+/* Fancybox 自定义样式 */
+.fancybox__container {
+  /* v6 背景变量是 --fancybox-backdrop-bg（旧版 --fancybox-bg 已不存在） */
+  --fancybox-backdrop-bg: rgba(0, 0, 0, 0.9);
+  /* 初始 fit ≈ 80% 视口：slide 四周留 10vh/10vw 内边距，露出黑幕（v6 无 fitToView 选项） */
+  --f-carousel-slide-padding: 10vh 10vw;
+}
+
+/* 光标恒为抓取：覆写 v6 的 will-zoom-in(zoom-in) / will-zoom-out / can-drag 规则，
+   本文件在 fancybox.css 之后加载、同特异性下后者生效；拖动态 grabbing 由
+   更高特异性的 .is-dragging 规则保留。 */
+.fancybox__slide .f-panzoom__wrapper {
+  cursor: grab;
+}
+
+.fancybox__slide .f-panzoom__wrapper.is-dragging,
+.fancybox__viewport .f-panzoom__wrapper.is-dragging {
+  cursor: grabbing;
+}
+
+.fancybox__toolbar {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+  padding: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.fancybox__caption {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  color: white;
+  font-size: 1rem;
+  padding: 1rem;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  border-radius: 8px;
+  margin: 0 1rem 1rem 1rem;
+}
+
+.fancybox__nav {
+  --carousel-button-svg-width: 24px;
+  --carousel-button-svg-height: 24px;
+}
+
+/* 按钮样式 */
+.fancybox__button {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.fancybox__button:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: scale(1.1);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.fancybox__button svg {
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+}
+
+.fancybox__infobar {
+  color: white;
+  font-size: 0.9rem;
+  padding: 0 8px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .fancybox__toolbar {
+    padding: 4px;
+  }
+  
+  .fancybox__button {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .fancybox__caption {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+    margin: 0 0.5rem 0.5rem 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .fancybox__button {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .fancybox__caption {
+    font-size: 0.8rem;
+    padding: 0.4rem;
+  }
+}

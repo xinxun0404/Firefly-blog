@@ -1,0 +1,78 @@
+# build output
+dist/
+
+# generated vndb covers
+public/vndb-covers/
+
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.production
+
+# macOS-specific files
+.DS_Store
+
+.vercel
+
+package-lock.json
+bun.lockb
+yarn.lock
+
+# ide
+.idea
+*.iml
+
+# docs
+Firefly-docs/
+
+# 私人笔记（只给自己看，不入库）
+docs/mine/
+
+# lite 版本
+Firefly-Lite/
+
+cache/
+package/
+.obsidian/
+
+# vibe coding
+.codex*
+.claude
+.mimocode
+
+# 主题示例文章存档（仅本地参考，不进仓库）
+/src/content/posts/demo/
+
+# 头像等本地素材暂存（不进仓库）
+/src/assets/images/demo/
+
+# 批二演示内容归档（本地模板参考，不进仓库）
+/demo/
+/src/content/projects/demo/
+
+# 主题自带大素材（不需要部署）
+public/assets/music/
+public/assets/fonts/
+src/assets/images/DesktopWallpaper/*
+!src/assets/images/DesktopWallpaper/starry-*.jpg
+src/assets/images/MobileWallpaper/*
+!src/assets/images/MobileWallpaper/starry-*.jpg
+
+# git 历史备份（临时）
+.git.old/
+.git.tmp/
+
+# git 历史备份（临时）
+.git.old/
+.git.tmp/

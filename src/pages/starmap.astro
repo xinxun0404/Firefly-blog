@@ -1,0 +1,272 @@
+---
+import MainGridLayout from "@/layouts/MainGridLayout.astro";
+
+// ============================================================
+// 星图数据 —— 想加一颗星，按下面的格式往数组里加一条即可
+// ============================================================
+
+// 已经做成的东西：会亮起来，所有人都能看到
+const litStars = [
+	{
+		title: "种下第一颗星",
+		date: "2026.11",
+		desc: "把这片星图搭起来，开始记录。第一颗星，种下了。",
+		tag: "起点",
+	},
+];
+
+// 还没做成的事：默认折叠，只有点开才看得到，写给自己看的
+const seeds = [
+	"Python / Git / Docker 打底",
+	"LLM API 与 Prompt 实践",
+	"Agent、RAG 与 LangChain",
+	"把模型搬到边缘设备上跑通",
+];
+
+const title = "我的星图";
+const description = "把走过的路，种成一片星空";
+---
+
+<MainGridLayout title={title} description={description}>
+	<div class="starmap-shell card-base">
+		<header class="starmap-header">
+			<div class="starmap-title">
+				<span class="star-mark" aria-hidden="true">✦</span>
+				<div>
+					<h2>{title}</h2>
+					<p>{description}</p>
+				</div>
+			</div>
+			<div class="star-count" aria-label={`已点亮 ${litStars.length} 颗星`}>
+				<span class="star-count-num">{litStars.length}</span>
+				<span>颗星已点亮</span>
+			</div>
+		</header>
+
+		<section aria-label="已点亮的星">
+			<h3 class="section-label"><span class="dot lit"></span>已点亮的星</h3>
+			<div class="star-grid">
+				{litStars.map((star) => (
+					<article class="star-card">
+						<div class="star-icon" aria-hidden="true">✦</div>
+						<div class="star-meta">
+							<span class="star-tag">{star.tag}</span>
+							<span class="star-date">{star.date}</span>
+						</div>
+						<h4>{star.title}</h4>
+						<p>{star.desc}</p>
+					</article>
+				))}
+			</div>
+		</section>
+
+		<details class="seed-fold">
+			<summary>
+				<span class="dot seed"></span>
+				<span>还没点亮的星</span>
+				<span class="fold-hint">（写给自己看的，点开才知道）</span>
+			</summary>
+			<ul class="seed-list">
+				{seeds.map((seed) => (
+					<li><span class="seed-star" aria-hidden="true">✧</span>{seed}</li>
+				))}
+			</ul>
+		</details>
+	</div>
+</MainGridLayout>
+
+<style>
+	.starmap-shell {
+		position: relative;
+		overflow: hidden;
+		padding: 2rem;
+		background: var(--card-bg) !important;
+	}
+
+	.starmap-header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 1rem;
+		flex-wrap: wrap;
+		margin-bottom: 2rem;
+	}
+
+	.starmap-title {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+	}
+
+	.star-mark {
+		font-size: 2rem;
+		color: var(--primary);
+		line-height: 1;
+	}
+
+	.starmap-title h2 {
+		color: #f5f3ff;
+		font-size: 1.5rem;
+		font-weight: 600;
+		margin: 0;
+	}
+
+	.starmap-title p {
+		margin: 0.25rem 0 0;
+		color: #c9c4e0;
+		font-size: 0.9rem;
+	}
+
+	.star-count {
+		display: flex;
+		align-items: baseline;
+		gap: 0.4rem;
+		font-size: 0.85rem;
+		color: #c9c4e0;
+	}
+
+	.star-count-num {
+		font-size: 1.75rem;
+		font-weight: 600;
+		color: var(--primary);
+		line-height: 1;
+	}
+
+	.section-label {
+		color: #f5f3ff;
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: 0.95rem;
+		font-weight: 500;
+		margin: 0 0 1rem;
+	}
+
+	.dot {
+		display: inline-block;
+		width: 8px;
+		height: 8px;
+		border-radius: 50%;
+	}
+
+	.dot.lit { background: var(--primary); box-shadow: 0 0 10px var(--primary); }
+	.dot.seed { background: currentColor; opacity: 0.4; }
+
+	.star-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+		gap: 1rem;
+	}
+
+	.star-card {
+		position: relative;
+		border: 1px solid var(--line-divider);
+		border-radius: 1rem;
+		padding: 1.25rem;
+		background: color-mix(in srgb, var(--primary) 6%, transparent);
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.star-card:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 8px 24px color-mix(in srgb, var(--primary) 20%, transparent);
+	}
+
+	.star-icon {
+		position: absolute;
+		top: 1rem;
+		right: 1.2rem;
+		font-size: 1.75rem;
+		color: var(--primary);
+		line-height: 1;
+		text-shadow: 0 0 16px var(--primary);
+	}
+
+	.star-meta {
+		display: flex;
+		gap: 0.5rem;
+		align-items: center;
+		margin-bottom: 0.6rem;
+	}
+
+	.star-tag,
+	.star-date {
+		font-size: 0.72rem;
+		padding: 0.1rem 0.5rem;
+		border-radius: 999px;
+	}
+
+	.star-tag {
+		background: color-mix(in srgb, var(--primary) 18%, transparent);
+		color: var(--primary);
+	}
+
+	.star-date { color: #c9c4e0; }
+
+	.star-card h4 {
+		color: #f5f3ff;
+		color: #f5f3ff;
+		margin: 0 0 0.4rem;
+		font-size: 1.05rem;
+		font-weight: 600;
+	}
+
+	.star-card p {
+		margin: 0;
+		font-size: 0.85rem;
+		line-height: 1.6;
+		color: #c9c4e0;
+	}
+
+	.seed-fold {
+		margin-top: 2rem;
+		border-top: 1px solid var(--line-divider);
+		padding-top: 1.25rem;
+	}
+
+	.seed-fold summary {
+		color: #c9c4e0;
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		cursor: pointer;
+		list-style: none;
+		font-size: 0.9rem;
+		opacity: 0.75;
+	}
+
+	.seed-fold summary::-webkit-details-marker { display: none; }
+
+	.seed-fold summary::after {
+		content: "▾";
+		margin-left: auto;
+		transition: transform 0.2s ease;
+	}
+
+	.seed-fold[open] summary::after { transform: rotate(180deg); }
+
+	.fold-hint { font-size: 0.78rem; color: #c9c4e0; }
+
+	.seed-list {
+		list-style: none;
+		padding: 0;
+		margin: 1rem 0 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+	}
+
+	.seed-list li {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		font-size: 0.85rem;
+		color: #c9c4e0;
+	}
+
+	.seed-star { color: var(--primary); opacity: 0.6; }
+
+	@media (max-width: 640px) {
+		.starmap-shell { padding: 1.25rem; }
+	}
+</style>
