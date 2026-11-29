@@ -66,8 +66,10 @@ public/assets/music/
 public/assets/fonts/
 src/assets/images/DesktopWallpaper/*
 !src/assets/images/DesktopWallpaper/starry-*.jpg
+!src/assets/images/DesktopWallpaper/galaxy-*.jpg
 src/assets/images/MobileWallpaper/*
 !src/assets/images/MobileWallpaper/starry-*.jpg
+!src/assets/images/MobileWallpaper/galaxy-*.jpg
 
 # git 历史备份（临时）
 .git.old/
