@@ -382,7 +382,7 @@ export const zh_TW: Translation = {
 
 	// 壁紙風格（田園主組 / 流螢備用組，批五）
 	[Key.wallpaperSet]: "壁紙風格",
-	[Key.wallpaperSetPastoral]: "田園",
+	[Key.wallpaperSetPastoral]: "星空",
 	[Key.wallpaperSetFirefly]: "流螢",
 
 	// 壁紙設置

@@ -391,7 +391,7 @@ export const ru: Translation = {
 
 	// Стиль обоев (основной «Пастораль» / альтернативный «Светлячки»)
 	[Key.wallpaperSet]: "Стиль обоев",
-	[Key.wallpaperSetPastoral]: "Пастораль",
+	[Key.wallpaperSetPastoral]: "Звёздное небо",
 	[Key.wallpaperSetFirefly]: "Светлячки",
 
 	// Настройки обоев

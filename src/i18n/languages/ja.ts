@@ -387,7 +387,7 @@ export const ja: Translation = {
 
 	// 壁紙スタイル（田園メイン / ホタル代替）
 	[Key.wallpaperSet]: "壁紙スタイル",
-	[Key.wallpaperSetPastoral]: "田園",
+	[Key.wallpaperSetPastoral]: "星空",
 	[Key.wallpaperSetFirefly]: "ホタル",
 
 	// 壁紙設定

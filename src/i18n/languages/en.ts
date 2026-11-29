@@ -390,7 +390,7 @@ export const en: Translation = {
 
 	// Wallpaper style (pastoral main set / firefly alt set)
 	[Key.wallpaperSet]: "Wallpaper Style",
-	[Key.wallpaperSetPastoral]: "Pastoral",
+	[Key.wallpaperSetPastoral]: "Starry",
 	[Key.wallpaperSetFirefly]: "Firefly",
 
 	// Wallpaper Settings

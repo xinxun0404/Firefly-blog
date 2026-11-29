@@ -388,7 +388,7 @@ export const ko: Translation = {
 
 	// 배경화면 스타일 (전원 메인 / 반딧불 대체)
 	[Key.wallpaperSet]: "배경화면 스타일",
-	[Key.wallpaperSetPastoral]: "전원",
+	[Key.wallpaperSetPastoral]: "별하늘",
 	[Key.wallpaperSetFirefly]: "반딧불",
 
 	// Wallpaper Settings

@@ -973,7 +973,7 @@ $effect(() => {
 					class:bg-(--btn-regular-bg-hover)={wallpaperSet === "main"}
 					onclick={() => switchWallpaperSet("main")}
 				>
-					<Icon icon="material-symbols:grass" class="text-[1.25rem] shrink-0"></Icon>
+					<Icon icon="material-symbols:star" class="text-[1.25rem] shrink-0"></Icon>
 					<span class="text-xs font-medium">{i18n(I18nKey.wallpaperSetPastoral)}</span>
 				</button>
 				<button

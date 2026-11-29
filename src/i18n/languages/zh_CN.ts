@@ -380,7 +380,7 @@ export const zh_CN: Translation = {
 
 	// 壁纸风格（田园主组 / 流萤备用组，批五）
 	[Key.wallpaperSet]: "壁纸风格",
-	[Key.wallpaperSetPastoral]: "田园",
+	[Key.wallpaperSetPastoral]: "星空",
 	[Key.wallpaperSetFirefly]: "流萤",
 
 	// 壁纸设置
