@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "种下一颗星，慢慢长成整片星空",
 
 	// 站点 URL
-	site_url: "https://firefly-blog.27800806817.workers.dev",
+	site_url: "https://firefly-blog.2780806817.workers.dev",
 
 	// 站点描述
 	description:
