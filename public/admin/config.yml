@@ -7,7 +7,7 @@ backend:
   repo: xinxun0404/Firefly-blog
   branch: master
 
-site_url: https://firefly-blog.2780806817.workers.dev
+site_url:https://xinxun-blog.top
 
 # Sveltia（/admin）上传的图片仍平铺在 public/assets/images/posts/，引用写
 # /assets/images/posts/xxx 绝对路径：封面与正文通吃，不受文章所在子目录层级影响
