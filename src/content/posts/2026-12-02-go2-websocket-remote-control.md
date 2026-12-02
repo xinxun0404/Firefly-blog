@@ -14,20 +14,6 @@ category: 技术
 series: 具身智能学习记录
 slug: go2-websocket-remote-control
 ---
----
-title: "Go2 机器狗实战：基于 WebSocket 与 Unitree SDK2 实现远程控制"
-date: 2026-12-02
-categories:
-  - 技术
-tags:
-  - 具身智能
-  - Go2
-  - Unitree
-  - Python
-  - WebSocket
-  - Ubuntu
-description: "记录一次真实 Go2 四足机器狗远程控制实践，从环境搭建、通信架构到机器人动作控制，探索具身智能与真实机器人之间的连接。"
----
 
 ## 一、前言
 
