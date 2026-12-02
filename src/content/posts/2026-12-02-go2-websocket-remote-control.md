@@ -10,7 +10,7 @@ tags:
   - Python
   - WebSocket
   - Ubuntu
-category: 技术
+category: 具身智能
 series: 具身智能学习记录
 slug: go2-websocket-remote-control
 ---
