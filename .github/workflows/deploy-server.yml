@@ -5,6 +5,10 @@ on:
     branches: [ master ]
   workflow_dispatch:
 
+concurrency:
+  group: deploy-server
+  cancel-in-progress: true
+
 jobs:
   deploy-server:
     runs-on: ubuntu-latest
