@@ -14,19 +14,6 @@ series: Go2 机器狗实战
 seriesOrder: 2
 slug: go2-agent-natural-language-control
 ---
----
-title: "Go2 机器狗实战（二）：给 Agent 装上手，用一句话控制真狗"
-description: "承接上一篇 WebSocket 远程控制，记录如何把大语言模型 Agent 部署到云服务器、与虚拟机相连，并打通 Agent、服务器、虚拟机、真狗四者的互通链路，最终用自然语言让真狗站立、卧倒、打招呼、比爱心。附完整架构与关键代码。"
-pubDate: 2026-12-04
-tags:
-  - 具身智能
-  - Agent
-  - Go2
-  - WebSocket
-  - DDS
-category: 具身智能
-series: Go2 机器狗实战
----
 
 > 具身智能系列第二篇。上一篇用网页按钮 + WebSocket 控制了真狗，这次给它装上"大脑"——说一句话，Agent 自己决定调用哪个动作。
 
